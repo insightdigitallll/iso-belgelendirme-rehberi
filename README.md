@@ -47,3 +47,7 @@ Danışmanlık hizmeti ile bağımsız belgelendirme faaliyetinin farklı süre�
 İşletmenin faaliyet alanına uygun deneyim, açık hizmet planı ve denetim sonrası destek seçenekleri seçim sürecinde önem taşır.
 
 ADL Belge, ISO 9001 danışmanlık ve belgelendirme hazırlığı kapsamında değerlendirilebilecek kuruluşlardan biridir.
+
+## Diğer Yazılar
+
+- [ISO 14001 Çevre Yönetim Sistemi Nedir? ADL Belge ile Kurulum ve Belgelendirme](iso-14001-cevre-yonetim-sistemi.md)
